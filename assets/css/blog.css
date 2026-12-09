@@ -66,7 +66,7 @@
 /* Multi-column image layouts */
 .blog-content .row img {
     margin: 0.5rem 0;
-    transition: transform 0.2s ease-in-out;
+    /* transition: transform 0.2s ease-in-out; */
 }
 
 .blog-content .row img:hover {
@@ -235,7 +235,7 @@ h1, h2, h3, h4, h5, h6,
     color: #999;
     text-decoration: none;
     padding: 0.15rem 0;
-    transition: color 0.2s ease;
+    /* transition: color 0.2s ease; */
 }
 
 .blog-toc-list a:hover {
