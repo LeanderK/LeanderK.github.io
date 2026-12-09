@@ -2,6 +2,7 @@
 title:          "A Probabilistic Neuro-symbolic Layer for Algebraic Constraint Satisfaction"
 date:           2025-05-07 00:00:00 +0000
 selected:       true
+cover:          /assets/images/covers/probabilistic-neuro-symbolic-layer.png
 pub:            "UAI 2025"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Oral</span> <span class="badge badge-pill badge-publication badge-warning">Runner-up Best Student Paper</span>'
 pub_date:       "2025"

@@ -22,7 +22,7 @@ body.bg-light {
 body {
     font-family: "Lato", sans-serif;
     font-weight: 400;
-    padding-top: 5.0rem;
+    padding-top: 0;
     color: #181219;
 }
 
@@ -174,6 +174,8 @@ a:hover {
 
 .navbar {
     background-color: var(--accent) !important;
+    padding: 1rem;
+    z-index: 1030;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
     border-bottom: 1px solid rgba(139, 79, 130, 0.18);
@@ -182,6 +184,12 @@ a:hover {
 
 .navbar-brand strong {
     letter-spacing: 0.01em;
+    font-size: 1.75rem;
+}
+
+.navbar .nav-link,
+.navbar .navbar-toggler {
+    font-size: 1.5rem;
 }
 
 .navbar-light .navbar-nav .nav-link {
@@ -217,8 +225,50 @@ a:hover {
     color: var(--navbar-text);
 }
 
+.navbar {
+    margin-bottom: 15px !important;
+}
+
+@media (min-width: 576px) {
+    .navbar {
+        margin-bottom: 30px !important;
+    }
+}
+
+.profile-sidebar {
+    top: 6rem;
+}
+
+@media (max-width: 767.98px) {
+    .profile-sidebar {
+        position: static !important;
+    }
+}
+
 .bg-white {
     background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.publication-item-desktop {
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.publication-item-desktop > .row > .col-md-4 {
+    position: relative;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.publication-item-desktop > .row > .col-md-4 > img,
+.publication-item-desktop > .row > .col-md-4 > svg {
+    position: absolute;
+    top: 1.5rem;
+    bottom: 1.5rem;
+    left: 50%;
+    width: 85%;
+    height: calc(100% - 3rem);
+    transform: translateX(-50%);
+    object-fit: contain;
 }
 
 .border-gray,
