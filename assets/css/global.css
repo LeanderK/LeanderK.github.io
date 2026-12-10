@@ -10,8 +10,8 @@
     --page-bg: #1B1B3A;
     --text-muted: #6f5a6d;
     --link-color: #ce00bf;
-    /* --navbar-text: #f9f9f9; */
-    --navbar-text: #1B1B3A;
+    /* --topbar-foreground: #1B1B3A; */
+    --topbar-foreground: #FFD23F;
     --card-bg: #7ff08f;
 }
 
@@ -201,7 +201,7 @@ a:hover {
 
 .navbar-light .navbar-nav .nav-link {
     /* color: rgba(47, 35, 48, 0.8); */
-    color: var(--navbar-text);
+    color: var(--topbar-foreground);
 }
 
 .navbar-light .navbar-nav .active > .nav-link,
@@ -209,17 +209,23 @@ a:hover {
 .navbar-light .navbar-nav .nav-link.show,
 .navbar-light .navbar-nav .show > .nav-link {
     /* color: var(--accent-deep); */
-    color: var(--navbar-text);
+    color: var(--topbar-foreground);
     font-weight: 700;
 }
 
 .navbar-light .navbar-brand {
-    color: var(--navbar-text);
+    color: var(--topbar-foreground);
 }
 
 .navbar-light .navbar-toggler,
 .navbar-light .navbar-toggler i {
-    color: var(--navbar-text);
+    color: var(--topbar-foreground);
+}
+
+.navbar-light .navbar-toggler {
+    border-color: var(--topbar-foreground);
+    border-width: 2px;
+    font-size: 1.75rem;
 }
 
 .navbar-toggler {
@@ -229,7 +235,7 @@ a:hover {
 .navbar-light .navbar-nav .nav-link:hover,
 .navbar-light .navbar-brand:hover,
 .navbar-light .navbar-toggler:hover {
-    color: var(--navbar-text);
+    color: var(--topbar-foreground);
 }
 
 .navbar {
