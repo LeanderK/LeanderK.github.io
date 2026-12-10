@@ -20,7 +20,7 @@ body.bg-light {
 }
 
 body {
-    font-family: "Lato", sans-serif;
+    font-family: "IBM Plex Sans", sans-serif;
     font-weight: 400;
     padding-top: 0;
     color: #181219;
@@ -28,7 +28,14 @@ body {
 
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: "Space Grotesk", sans-serif;
     font-weight: 700;
+}
+
+.display-1, .display-2, .display-3, .display-4,
+.navbar-brand,
+.btn {
+    font-family: "Space Grotesk", sans-serif;
 }
 
 .text-profile-bio strong {
@@ -126,7 +133,6 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .text-profile-bio {
-    /* font-family: "Raleway"; */
     font-weight: 400;
 }
 
@@ -189,6 +195,7 @@ a:hover {
 
 .navbar .nav-link,
 .navbar .navbar-toggler {
+    font-family: "Space Grotesk", sans-serif;
     font-size: 1.5rem;
 }
 
