@@ -1,18 +1,24 @@
 @charset "utf-8";
 :root {
-    --accent: #ce00bf;
+    /* --accent: #ce00bf; */
+    --accent: #FFA6C9;
     --accent-strong: #d85bc0;
     /* --accent-deep: #181219; */
     --accent-deep: #1B1B3A;
     --accent-soft: #fdf2fa;
     --border-soft: #efd8e9;
     /* --page-bg: #f9f9f9; */
-    --page-bg: #1B1B3A;
+    /* --page-bg: #1B1B3A; */
+    --page-bg: #424B54;
     --text-muted: #6f5a6d;
-    --link-color: #ce00bf;
+    /* --link-color: #ce00bf; */
+    /* --link-color: #FFA6C9; */
+    --link-color: #1B1B3A;
     /* --topbar-foreground: #1B1B3A; */
-    --topbar-foreground: #FFD23F;
-    --card-bg: #7ff08f;
+    /* --topbar-foreground: #FFD23F; */
+    --topbar-foreground: #424B54;
+    /* --card-bg: #7ff08f; */
+    --card-bg: #AAEBA4;
 }
 
 body.bg-light {
@@ -317,8 +323,8 @@ a:hover {
 
 .badge-publication.badge-warning {
     background-color: var(--accent);
-    /* color: #4d2a46; */
-    color: #f9f9f9;
+    color: #4d2a46;
+    /* color: #f9f9f9; */
 }
 
 .badge-publication.badge-secondary {
