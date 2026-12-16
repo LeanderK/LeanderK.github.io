@@ -5,16 +5,20 @@
             <h3 class="section-card-header mb-0">Community Service</h3>
             <div class="card-body section-card-body">
                 <div class="section-card-content p-3">
-                    <ul class="list small pl-3 mb-1">
-                        {% for item in site.data.profile.community_service %}
-                        <li>
-                            <div class="d-flex">
-                                <div>{{ item.name }}{% if item.position %} ({{ item.position }}){% endif %}</div>
-                                <div class="ml-auto mt-auto no-break"><em>{{ item.date }}</em></div>
-                            </div>
-                        </li>
-                        {% endfor %}
-                    </ul>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <ul class="list-unstyled small mb-1">
+                                {% for item in site.data.profile.community_service %}
+                                <li>
+                                    <div class="d-flex">
+                                        <div>{{ item.name }}{% if item.position %} ({{ item.position }}){% endif %}</div>
+                                        <div class="ml-auto mt-auto no-break"><em>{{ item.date }}</em></div>
+                                    </div>
+                                </li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
