@@ -4,7 +4,8 @@ navbar_name: "Leander Kurscheidt"
 
 positions:
 - name: PhD Student in Machine Learning
-- name: School of Informatics, University of Edinburgh
+- name: School of Informatics
+- name: University of Edinburgh
 
 email: "L.Kurscheidt@sms.ed.ac.uk"
 gscholar: "https://scholar.google.com/citations?user=SAXsBIYAAAAJ&hl=en"
@@ -43,3 +44,26 @@ education:
 - name: Karlsruhe Institute of Technology
   position: Bsc in Informatics
   date: 2015 - 2019
+
+community_service:
+- name: ICML
+  position: Reviewer, Gold Reviewer 26
+  date: 2026
+- name: UAI
+  position: Reviewer
+  date: 2026
+- name: NeurIPS
+  position: Reviewer
+  date: 2026
+- name: NeSy
+  position: Reviewer
+  date: 2026
+- name: ICLR
+  position: Reviewer
+  date: 2025, 2026
+- name: AISTATS
+  position: Reviewer
+  date: 2026
+- name: TLMR
+  position: Reviewer
+  date: 2025
